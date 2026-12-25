@@ -36,6 +36,18 @@ A key comes with 25 free credits, enough for 8 videos, and needs no card:
 [get a key](https://suprsonic.ai/get-api-key?utm_source=youtube-dl-exec&utm_medium=readme). It brings `youtube-dl-exec` 3.1 along, which
 needs Python 3.11 or newer on Linux and macOS, as before.
 
+## What works on a server
+
+On 25 December 2026 we asked for eight public YouTube videos from eight of GitHub's cloud machines, with the lines of each package's
+README. [The runs are public](https://github.com/founden-bot/youtube-dl-exec-suprsonic/actions/workflows/measure.yml):
+
+| Package | Videos that arrived, of 64 | What it said otherwise |
+|---|---|---|
+| `youtube-dl-exec` 3.1 | 8, the same one on each machine | Sign in to confirm you're not a bot |
+| `youtube-dl-exec-suprsonic` | 64 | |
+
+On a home connection YouTube is less strict, and yt-dlp gets most videos by itself. Those stay free with this package too.
+
 ## What is the same
 
 Everything: `youtubedl(url, flags, options)`, `youtubedl.exec`, `create`, `update`, `args`, `isJSON`, `constants`, the TypeScript types
