@@ -1,0 +1,48 @@
+{
+  "name": "youtube-dl-exec-suprsonic",
+  "version": "0.1.0",
+  "description": "youtube-dl-exec that also delivers on servers: when YouTube answers \"Sign in to confirm you're not a bot\", the same video still comes. Change one line.",
+  "license": "MIT",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "test": "node --test tests/index.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "youtube-dl-exec": "^3.1.0",
+    "yt-dlp-suprsonic": "^0.1.0"
+  },
+  "homepage": "https://suprsonic.ai/integrations/youtube-dl-exec?utm_source=youtube-dl-exec&utm_medium=package",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/founden-bot/youtube-dl-exec-suprsonic.git"
+  },
+  "bugs": {
+    "url": "https://github.com/founden-bot/youtube-dl-exec-suprsonic/issues",
+    "email": "support@suprsonic.ai"
+  },
+  "keywords": [
+    "youtube-dl-exec",
+    "youtube-dl",
+    "yt-dlp",
+    "youtube",
+    "youtube-downloader",
+    "video-downloader",
+    "video",
+    "download",
+    "mp4",
+    "audio",
+    "not a bot",
+    "tiktok",
+    "instagram",
+    "server",
+    "docker"
+  ]
+}

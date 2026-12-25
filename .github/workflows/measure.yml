@@ -1,0 +1,30 @@
+name: yt-dlp from Node, measured
+
+# Eight public YouTube videos on eight cloud machines, asked for with each package that starts yt-dlp from Node, as its README
+# shows and with the plugin.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        machine: [1, 2, 3, 4, 5, 6, 7, 8]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm install --no-package-lock --no-audit --no-fund && npm i --no-save --no-audit --no-fund yt-dlp-wrap@latest ytdlp-nodejs@latest && npm ls --depth 0
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: node tests/measure.mjs
+        env:
+          SUPRSONIC_API_KEY: ${{ secrets.SUPRSONIC_API_KEY }}
