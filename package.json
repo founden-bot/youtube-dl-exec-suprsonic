@@ -1,6 +1,6 @@
 {
   "name": "youtube-dl-exec-suprsonic",
-  "version": "0.1.1",
+  "version": "0.1.3",
   "description": "youtube-dl-exec that also delivers on servers: when YouTube answers \"Sign in to confirm you're not a bot\", the same video still comes. Change one line.",
   "license": "MIT",
   "main": "index.js",
@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "youtube-dl-exec": "^3.1.0",
-    "yt-dlp-suprsonic": "^0.1.0"
+    "yt-dlp-suprsonic": "^0.2.1"
   },
   "homepage": "https://suprsonic.ai/integrations/youtube-dl-exec?utm_source=youtube-dl-exec&utm_medium=package",
   "repository": {
