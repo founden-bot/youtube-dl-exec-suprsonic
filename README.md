@@ -66,8 +66,12 @@ works for an hour.
 | Its sound only (`format: "ba"` or `extractAudio: true`) | 2 credits |
 | The same file again within an hour | nothing |
 
-500 credits are $9 once, and do not expire: about 166 videos. Monthly plans bring a video to about $0.03
-([prices](https://suprsonic.ai/plans?utm_source=youtube-dl-exec&utm_medium=readme)). To set a limit for one call, pass
+500 credits are $9 once (~166 videos) and do not expire, 2,500 credits are $29 (~833 videos), and the
+[Pro Annual Pass](https://suprsonic.ai/get-api-key?buy_pack=annual_pro_290&utm_source=youtube-dl-exec&utm_medium=readme) is $290 once
+for 24,000 non-expiring credits (+17% bonus, ~8,000 videos, saving $58 vs 12 months of Pro). Monthly plans bring a video to about $0.03
+([prices](https://suprsonic.ai/plans?utm_source=youtube-dl-exec&utm_medium=readme)). Try live without signing up in the
+[Suprsonic API Playground](https://suprsonic.ai/playground?utm_source=youtube-dl-exec&utm_medium=readme) or read
+[Developer Briefs](https://suprsonic.ai/briefs?utm_source=youtube-dl-exec&utm_medium=readme). To set a limit for one call, pass
 `extractorArgs: "suprsonic:max_credits=9"`.
 
 ## Good to know
@@ -87,12 +91,3 @@ works for an hour.
   [issues](https://github.com/founden-bot/youtube-dl-exec-suprsonic/issues).
 
 MIT license.
-
-## Live Browser Tools, Agent Skills & Hugging Face Spaces
-
-Try Suprsonic capabilities directly in your browser (25 free credits on signup, no card; failed calls cost $0; keyless x402 & Stripe MPP available from `$0.01-$0.18/call`):
-
-- **Video & Audio:** [TikTok Downloader](https://suprsonic.ai/tiktok-video-downloader), [Facebook Downloader](https://suprsonic.ai/facebook-video-downloader), [Video Clipper](https://suprsonic.ai/video-clipper), [SRT/VTT Subtitle Generator](https://suprsonic.ai/subtitle-generator), [Video to Frames](https://suprsonic.ai/video-to-frames), [Audio Transcriber](https://suprsonic.ai/audio-transcriber), [Ad Breakdown](https://suprsonic.ai/ad-breakdown)
-- **Web Data & Enrichment:** [Email Verifier](https://suprsonic.ai/email-verifier), [Work Email Finder](https://suprsonic.ai/email-finder), [Phone Validator](https://suprsonic.ai/phone-validator), [Google Maps Scraper](https://suprsonic.ai/google-maps-scraper), [Company Enrichment](https://suprsonic.ai/company-enrichment), [Website Screenshot](https://suprsonic.ai/website-screenshot)
-- **Document AI & Media:** [Invoice OCR Parser](https://suprsonic.ai/invoice-parser), [Background Remover](https://suprsonic.ai/background-remover), [File Converter](https://suprsonic.ai/file-converter), [JSON Extractor](https://suprsonic.ai/json-extractor)
-- **Ecosystem:** [14 Agent Skills](https://github.com/founden-bot/suprsonic-skills) | [20 Live Hugging Face Spaces](https://huggingface.co/suprsonic) | [n8n Verified Node & 9 Blueprints](https://github.com/founden-bot/n8n-suprsonic-workflows)
