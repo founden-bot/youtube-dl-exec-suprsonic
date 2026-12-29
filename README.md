@@ -66,9 +66,9 @@ works for an hour.
 | Its sound only (`format: "ba"` or `extractAudio: true`) | 2 credits |
 | The same file again within an hour | nothing |
 
-500 credits are $9 once (~166 videos) and do not expire, 2,500 credits are $29 (~833 videos), and the
+500 credits are $9 once (~166 videos), valid for 12 months, 2,500 credits are $29 (~833 videos), and the
 [Pro Annual Pass](https://suprsonic.ai/get-api-key?buy_pack=annual_pro_290&utm_source=youtube-dl-exec&utm_medium=readme) is $290 once
-for 24,000 non-expiring credits (+17% bonus, ~8,000 videos, saving $58 vs 12 months of Pro). Monthly plans bring a video to about $0.03
+for 24,000 credits valid for 12 months (+17% bonus, ~8,000 videos, saving $58 vs 12 months of Pro). Monthly plans bring a video to about $0.03
 ([prices](https://suprsonic.ai/plans?utm_source=youtube-dl-exec&utm_medium=readme)). Try live without signing up in the
 [Suprsonic API Playground](https://suprsonic.ai/playground?utm_source=youtube-dl-exec&utm_medium=readme) or read
 [Developer Briefs](https://suprsonic.ai/briefs?utm_source=youtube-dl-exec&utm_medium=readme). To set a limit for one call, pass
